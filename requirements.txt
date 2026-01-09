@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+langchain-openai
+websockets>=11.0
